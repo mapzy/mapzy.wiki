@@ -1,6 +1,3 @@
-
-# Introduction
-
 Welcome to Mapzy!
 
 Mapzy is a store locator. Our goal is to make it easy for people who want to add stores (or other types of locations) to a map and display that map on their own website. A good example is a clothing brand showing a map of stores where their clothes can be bought. Our goal is to make Mapzy simple and not clutter it with features that only 1% of our customers ever use.
