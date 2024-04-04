@@ -35,6 +35,6 @@ Once you have added some locations to your map and are ready to add it to your w
 
 This is just a simple piece of HTML code. You can copy and paste into any website that allows displaying HTML code and your map will show up.
 
-There are few ways to customize this HTML snippet that will change how your map will be displayed or behave. You can learn more about them in our [dedicated section](/wiki/Embedding-options#height-and-width).
+There are few ways to customize this HTML snippet that will change how your map will be displayed or behave. You can learn more about them in our [dedicated section](https://github.com/mapzy/mapzy/wiki/Embedding-options#height-and-width).
 
 You can learn more about how iframes work from the excellent [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe).
