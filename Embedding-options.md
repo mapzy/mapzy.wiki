@@ -62,9 +62,21 @@ To disable accidental zoom, simply append the URL parameter `no_accidental_zoom=
 </iframe> 
 ```
 
-Make sure not to forget the `?`.
-
 Once enabled, your visitors will be able to zoom the map by either pressing cmd/control and zooming on desktop, or by using two fingers on mobile devices such as smartphones and tablets.
+
+# Set language
+You can set a specific language for the map. The language setting shows the names of the days in the opening times and the interface of the search field in the defined language. To set a language, append the `language=de` parameter to your embedded map URL with the desired language.
+
+For example:
+
+```html
+<iframe src="https://app.mapzy.io/maps/m5PHzy?language=de
+  allow="geolocation" title="Map by Mapzy" loading="lazy"
+  referrerpolicy="no-referrer" height="600px" width="100%">
+</iframe> 
+```
+
+Currently supported languages are English (`en`), German (`de`) and French (`fr`). If you don't set this parameter, Mapzy will detect the user's browser's language, and if it's one of the supported languages, display the interface in that language. Unsupported languages fall back to English.
 
 # Advanced styling
 
